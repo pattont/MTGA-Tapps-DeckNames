@@ -15,7 +15,7 @@ This repository only publishes the file.
 | `deck_names.json` | The deck-names file (schema 1): ladder deck lists for each Arena format's current meta period, naming rules, role card lists and colour cut-offs. |
 | `SOURCES.txt` | Where the data comes from, with MTGOFormatData's licence. |
 
-The two files appear with the first weekly build.
+Both are rebuilt every day.
 
 ## How Tapps uses it
 
@@ -33,13 +33,14 @@ The two files appear with the first weekly build.
 ## How it is made
 
 A build script in the tracker's repository (`scripts/build_deck_names.py`) makes the
-file once a week, on Fridays.
+file every day. New ladder periods start on Tuesdays, and their lists fill in
+through the week, so each day's file names more decks.
 
 - **It checks its own work before publishing.** For each format, the names the new
   file gives must match the ladder's own names often enough on sample hands. A format
   must also not lose half its names compared with the last file. A format that fails
   keeps its previous lists, and a build that fails outright publishes nothing.
-- **Only that weekly build commits here.** Pull requests are not used.
+- **Only that daily build commits here.** Pull requests are not used.
 - **Where to change things:**
   - To change a rule, add an alias or report a wrong name, open an issue or pull
     request on [MTGA-Tapps](https://github.com/pattont/MTGA-Tapps). The rules live in
