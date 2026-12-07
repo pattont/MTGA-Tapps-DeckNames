@@ -1,4 +1,4 @@
-deck_names.json, built 2026-12-06 by scripts/build_deck_names.py in the Tapps Tracker
+deck_names.json, built 2026-12-07 by scripts/build_deck_names.py in the Tapps Tracker
 repository, from:
 
 - Ladder deck lists and archetype names: untapped.gg ladder data (each format's
